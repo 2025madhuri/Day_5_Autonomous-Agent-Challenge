@@ -1,0 +1,3 @@
+# Lab Summary
+
+The hardest part of planning this autonomous agent project was reducing the scope into a realistic MVP while still keeping the solution valuable. Initially, many advanced features such as semantic search, recommendations, and full PDF analysis were considered, but the scope was intentionally reduced to processing one arXiv paper URL, generating a summary, and storing the result in Notion. If the project were repeated, duplicate detection and error handling would be designed earlier in the workflow. The biggest open question is how the quality and accuracy of summaries will scale when moving from abstracts to full research papers.
